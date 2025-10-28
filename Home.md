@@ -9,3 +9,7 @@
 ##### nivel 5 
 
 ###### nivel 6
+
+Como escrever um paragrafo?
+Sera que esta linha esta num paragrafo separado da primeira
+isto é uma nova linha 
