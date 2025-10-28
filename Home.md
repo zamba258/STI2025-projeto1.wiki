@@ -58,3 +58,51 @@ um ponto final e um espaço
     3. DMD
 3. Licenciaturas    
     1. LESTI
+
+##  Realce
+
+- **palavras a negrito** - rodear o texto que quero negrito com dois ** 
+- *italico* - rodear o texto com um *
+- ~~rasurado~~  - roder com dois ~~
+- ``monoespaço`` - rodear com dois ``
+- 
+
+## Links 
+
+Para criar links utiliza-se parentesis retos e parentises ccurvos
+
+- [texto](link)
+- [Ualg](https://ualg.pt)
+
+Links de referencia
+
+- [Google home][Google]
+- [Github][1]
+- [Markdown guide]
+
+[Google]: https://google.com
+[1]: https://github.com
+[Markdown Guide]: https://www.markdownguide.org
+
+
+## Imagens 
+
+Imagens sao como links so com um ponto de exclamacao no incio 
+
+![icon markdown](https://seekicon.com/free-icon-download/markdown_4.png)
+
+texto depois da imagem 
+
+<hr>
+
+## Codigo
+
+Posso escrever codigo que vai aparecer na mesma linha usado `print("ola")`  como é este caso
+
+blocos de codigo
+
+````python
+n= input("Qual numero")
+y = 2*n
+print(y)
+````
