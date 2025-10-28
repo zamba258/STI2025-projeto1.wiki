@@ -84,6 +84,10 @@ Links de referencia
 [1]: https://github.com
 [Markdown Guide]: https://www.markdownguide.org
 
+[Voltar ao incio ](#wiki-do-projeto-1)
+
+[Link para outra pagina](sintaxe-extendida)
+
 
 ## Imagens 
 
@@ -106,3 +110,13 @@ n= input("Qual numero")
 y = 2*n
 print(y)
 ````
+
+
+---
+
+## Citaçoes
+
+>To be or not to be?
+>
+>That is the question!
+>>Subcitation
